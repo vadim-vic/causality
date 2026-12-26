@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Causality helps researchers select and generate causal mathematical models."
+    />
+    <title>Causality — Causal Model Selection</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a class="brand" href="#" aria-label="Causality home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        Causality
+      </a>
+      <a class="nav-link" href="https://github.com/vadim-vic/causality">View on GitHub <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Causal inference toolkit</p>
+          <h1>Find the model.<br /><em>Explain the cause.</em></h1>
+          <p class="intro">
+            A focused workspace for selecting and generating causal mathematical models—
+            turning assumptions and observations into clear, testable structures.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="#workflow">Explore the workflow <span aria-hidden="true">↓</span></a>
+            <a class="button secondary" href="https://github.com/vadim-vic/causality">Open repository</a>
+          </div>
+        </div>
+
+        <div class="model-visual" aria-label="Causal model diagram">
+          <div class="visual-grid"></div>
+          <svg viewBox="0 0 620 520" role="img" aria-label="Example causal model">
+            <defs>
+              <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+                <path d="M0,0 L0,6 L7,3 z" fill="#f7f4ec" />
+              </marker>
+            </defs>
+            <path class="edge" d="M180 165 C260 118 320 118 402 180" marker-end="url(#arrow)" />
+            <path class="edge" d="M176 192 C280 260 324 290 410 330" marker-end="url(#arrow)" />
+            <path class="edge" d="M166 345 C260 372 330 384 416 356" marker-end="url(#arrow)" />
+            <g class="node">
+              <circle cx="150" cy="180" r="44" />
+              <text x="150" y="176">X</text>
+              <text class="node-label" x="150" y="200">Treatment</text>
+            </g>
+            <g class="node">
+              <circle cx="438" cy="180" r="44" />
+              <text x="438" y="176">M</text>
+              <text class="node-label" x="438" y="200">Mediator</text>
+            </g>
+            <g class="node">
+              <circle cx="438" cy="350" r="44" />
+              <text x="438" y="346">Y</text>
+              <text class="node-label" x="438" y="370">Outcome</text>
+            </g>
+            <g class="node muted">
+              <circle cx="150" cy="350" r="44" />
+              <text x="150" y="346">Z</text>
+              <text class="node-label" x="150" y="370">Context</text>
+            </g>
+          </svg>
+          <div class="visual-caption"><span>Model 04</span><span>Identifiable</span></div>
+        </div>
+      </section>
+
+      <section class="workflow" id="workflow">
+        <div class="section-heading">
+          <p class="eyebrow">From assumption to answer</p>
+          <h2>One continuous modeling loop.</h2>
+        </div>
+        <div class="steps">
+          <article>
+            <span class="step-number">01</span>
+            <h3>Define</h3>
+            <p>Describe variables, relationships, and the assumptions behind them.</p>
+          </article>
+          <article>
+            <span class="step-number">02</span>
+            <h3>Compare</h3>
+            <p>Evaluate candidate structures and distinguish plausible explanations.</p>
+          </article>
+          <article>
+            <span class="step-number">03</span>
+            <h3>Generate</h3>
+            <p>Build formal models ready for analysis, simulation, and revision.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Causality</span>
+      <span>Open source · CC0</span>
+    </footer>
+  </body>
+</html>
